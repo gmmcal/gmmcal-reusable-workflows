@@ -12,7 +12,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'docker/login-action@v4.8.0'
         - 'docker/setup-buildx-action@v4.4.1'
-        - 'ruby/setup-ruby@v1.348.0'
+        - 'ruby/setup-ruby@v1.349.0'
         - 'webfactory/ssh-agent@v0.10.0'
     '.github/workflows/_docker.yml':
         - 'actions/checkout@v7.0.1'
@@ -22,13 +22,13 @@ workflows:
     '.github/workflows/_lint.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'ruby/setup-ruby@v1.348.0'
+        - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/_preview.yml':
         - 'actions/checkout@v7.0.1'
         - 'docker/login-action@v4.8.0'
         - 'docker/setup-buildx-action@v4.4.1'
         - 'jdx/mise-action@v5.6.0'
-        - 'ruby/setup-ruby@v1.348.0'
+        - 'ruby/setup-ruby@v1.349.0'
         - 'webfactory/ssh-agent@v0.10.0'
     '.github/workflows/_release.yml':
         - 'ncipollo/release-action@v1.21.0'
@@ -36,7 +36,7 @@ workflows:
         - 'ietf-tools/semver-action@v1.12.0'
     '.github/workflows/_tests.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.348.0'
+        - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.5'
@@ -100,9 +100,9 @@ dependencies:
         commit: 'sha1-339a81892b84b4eeb0f6e744e4574d79d0d9b8dd'
         owner_id: 5712756
         repo_id: 204020546
-    'ruby/setup-ruby@v1.348.0':
-        ref: 'v1.348.0'
-        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
+    'ruby/setup-ruby@v1.349.0':
+        ref: 'v1.349.0'
+        commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
         owner_id: 210414
         repo_id: 231208785
     'webfactory/ssh-agent@v0.10.0':
